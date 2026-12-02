@@ -14,12 +14,16 @@ const bigShoulders = localFont({
   src: "../fonts/BigShoulders-Bold.ttf",
   variable: "--font-display",
   weight: "700",
+  display: "swap",
+  adjustFontFallback: "Arial",
 });
 
 const dmMono = localFont({
   src: "../fonts/DMMono-Regular.ttf",
   variable: "--font-mono-brand",
   weight: "400",
+  display: "swap",
+  adjustFontFallback: "Arial",
 });
 
 // Body copy: long paragraphs in DM Mono were tiring to read; mono stays for labels (.fig-label)

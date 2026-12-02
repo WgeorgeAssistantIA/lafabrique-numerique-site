@@ -88,8 +88,7 @@ export default function Hero() {
             </div>
 
             <h1
-              className="hero-in font-display uppercase text-4xl sm:text-6xl lg:text-[4.25rem] leading-[0.96] sm:leading-[0.94] tracking-tight"
-              style={{ animationDelay: "90ms" }}
+              className="font-display uppercase text-4xl sm:text-6xl lg:text-[4.25rem] leading-[0.96] sm:leading-[0.94] tracking-tight"
             >
               {h.titleA}{" "}
               <span className="bg-gradient-to-r from-cyan via-[#8be9f5] to-amber bg-clip-text text-transparent glow-pulse">
