@@ -1046,4 +1046,116 @@ export const newPostsEn: BlogPost[] = [
       },
     ],
   },
+  {
+    id: "website-cost-tradesperson-sme-2026",
+    slug: "how-much-does-a-website-cost-for-a-tradesperson-or-small-business",
+    title: "How Much Does a Website Cost for a Tradesperson or Small Business in 2026?",
+    metaTitle: "Website Cost for Tradespeople and Small Businesses (2026)",
+    metaDescription:
+      "From a few hundred to several thousand euros: what a website price covers for a tradesperson or small business, the yearly costs and the traps to avoid.",
+    date: "2026-12-03",
+    dateLabel: "December 3, 2026",
+    excerpt:
+      "A tradesperson's website can cost anywhere from a few hundred to several thousand euros. What the price really covers, the recurring costs people forget, and the questions to ask before signing a quote.",
+    tags: ["Showcase website", "Small business", "Pricing"],
+    sections: [
+      {
+        h: "Introduction",
+        p: [
+          "For a tradesperson or very small business, a showcase website realistically costs between a few hundred euros (do-it-yourself tool or entry-level offer) and several thousand euros (agency). Agency budgets reported by comparison sites sit well above what a small local business needs: the gap has less to do with quality than with what the price includes.",
+          "This article explains what moves the price, the yearly costs that quotes often leave out, and the questions to ask before committing. As a transparent example we also give our own prices in Roanne, France: they are a benchmark, not a conclusion.",
+        ],
+      },
+      {
+        h: "What are the price ranges in 2026?",
+        p: [
+          "There is no single price, but there are three broad families. The first is a do-it-yourself site built with an online builder: published comparisons put the subscription at a few hundred euros a year, but design, writing and setup time are on you.",
+          "The second is a site built by a freelancer or a small local studio, for one to five pages. Published rates run from a few hundred euros for a single page to around a thousand euros or somewhat more for a few pages. This is the family that suits most tradespeople.",
+          "The third is the agency. The La Fabrique du Net barometer, which aggregates project budgets in France, gives a median of about €3,800 for a showcase site and a common range of €2,000 to €8,000. These figures come from agency projects, often more ambitious (copywriting, branding, features), so they do not describe the typical need of a plumber or a hairdresser. La Fabrique du Net is an agency directory, unrelated to La Fabrik Numérique.",
+        ],
+      },
+      {
+        h: "What makes the price go up or down?",
+        p: [
+          "The number of pages first: a single page presenting the business, past work, reviews and a call button is enough for many trades; five pages (home, services, projects, about, contact) let you target more searches.",
+          "Then the content. Who writes the text, who supplies the photos? A site with real job-site photos and customer reviews inspires more trust than one full of stock images, but that material has to exist. When it is missing, it must be budgeted: provider time, or a photo session.",
+          "Finally the features: online booking, automated quotes, a shop, a customer area. Each one adds development and maintenance. For a tradesperson, a contact form and a tap-to-call number cover most of the initial need; the rest can come later if usage justifies it. If you are torn between a simple site and a more complex tool, see [showcase website or web app: how to choose](/en/blog/showcase-website-or-web-app-how-to-choose).",
+        ],
+      },
+      {
+        h: "What recurring costs should you plan for after launch?",
+        p: [
+          "This is the point quotes most often skip. First the domain name and hosting: roughly €15 to €50 a year for a simple site. One rule matters: both should be in your name, otherwise you depend on the provider to ever get your site back.",
+          "Then maintenance and edits. A static site of a few pages needs little upkeep, but you will probably want to change opening hours, add a job or fix a sentence. Ask how edits are billed: on request, as an annual package, or included. With us, support after launch is on demand at €350 per day, or through an ongoing plan.",
+          "Be wary of monthly subscriptions where the provider owns the site: the cost looks low at first, adds up over several years, and if you stop paying the site disappears. Always compare the cost over three years, as you would for a [custom tool versus a SaaS subscription](/en/blog/custom-tool-vs-saas-real-cost-over-3-years).",
+        ],
+      },
+      {
+        h: "What does a site cost at La Fabrik Numérique, as an example?",
+        p: [
+          "Our prices are displayed on the site. A one-page site starts at €590 excl. VAT, and a showcase site of up to five pages at €790 excl. VAT. Custom design, mobile-friendly layout, Google optimisation and launch are included; the domain name and hosting stay in your name, for about €15 to €50 a year. For a web app or software, the starting price is higher and a free quote follows a first conversation.",
+          "These prices are for a simple need: present a business, reassure visitors, receive quote requests. They do not fit a project with a shop, booking or customer area: then the quote depends on scope, and that is normal. The usual lead time for a showcase site is two to four weeks, depending on how fast approvals come in and when content is available.",
+        ],
+      },
+      {
+        h: "What questions should you ask before signing a quote?",
+        p: [
+          "• Are the domain and hosting in my name, and can I get the site files back if I change provider?",
+          "• What does the price include: copywriting, photos, mobile version, legal notices, contact form, local SEO?",
+          "• How many rounds of corrections are included, and how are edits billed after launch?",
+          "• Is there a monthly subscription, and what happens when it stops?",
+          "• Will the site be fast on mobile and readable by Google? Ask to see a delivered site and test it on your phone.",
+          "A serious provider answers these in writing, without detours. To understand how your site will be found afterwards, our article [SEO vs GEO](/en/blog/seo-vs-geo-online-visibility-2026) explains what search engines and AI assistants are looking for today.",
+        ],
+      },
+      {
+        h: "Conclusion: the right price is the one that covers your real need",
+        p: [
+          "For a tradesperson or small business, an effective site does not need an agency budget: one or a few clear pages, real photos, reviews, a tap-to-call number and sound local SEO are enough for most trades. What matters is comparing what each price includes, keeping ownership of your domain and files, and costing everything over three years.",
+          "If you want an opinion on the scope that suits you, [get in touch](/en#contact): we will tell you what you need, including when a do-it-yourself solution is enough.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "What budget should a tradesperson plan for a website?",
+        a:
+          "From a few hundred euros for a single page to around a thousand euros or more for a few pages with a freelancer; agencies sit well above. Add €15 to €50 a year for domain and hosting.",
+      },
+      {
+        q: "Do you have to pay every year after launch?",
+        a:
+          "Yes, at least for the domain name and hosting. Maintenance and edits depend on the contract: on request, a package or a subscription.",
+      },
+      {
+        q: "Is an online site builder enough?",
+        a:
+          "For a simple need and if you have time, yes. You save on the upfront budget but take on design, writing and SEO yourself.",
+      },
+      {
+        q: "How long does it take to build a showcase site?",
+        a:
+          "Typically two to four weeks, depending on the content to supply and how quickly approvals come in.",
+      },
+      {
+        q: "Do I own the site?",
+        a:
+          "You should: require that the domain and hosting are in your name and that the files are handed over. Beware of subscriptions where the site disappears when payment stops.",
+      },
+    ],
+    links: [
+      {
+        label: "Showcase website or web app: how to choose",
+        url: "/en/blog/showcase-website-or-web-app-how-to-choose",
+      },
+      {
+        label: "Custom tool vs SaaS: the real cost over 3 years",
+        url: "/en/blog/custom-tool-vs-saas-real-cost-over-3-years",
+      },
+      {
+        label: "SEO vs GEO: online visibility in 2026",
+        url: "/en/blog/seo-vs-geo-online-visibility-2026",
+      },
+    ],
+  },
 ];

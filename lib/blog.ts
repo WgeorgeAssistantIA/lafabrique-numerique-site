@@ -373,6 +373,10 @@ const fr: BlogContent = {
       ],
       links: [
         {
+          label: "Combien coûte un site internet pour un artisan ou une TPE en 2026 ?",
+          url: "/blog/combien-coute-un-site-internet-pour-un-artisan-ou-une-tpe",
+        },
+        {
           label: "Découvrir VoxCut → voxcutpro.com",
           url: "https://voxcutpro.com",
         },
@@ -447,6 +451,10 @@ const fr: BlogContent = {
         },
       ],
       links: [
+        {
+          label: "Combien coûte un site internet pour un artisan ou une TPE en 2026 ?",
+          url: "/blog/combien-coute-un-site-internet-pour-un-artisan-ou-une-tpe",
+        },
         {
           label: "Découvrir Nyctale → nyctale.fr",
           url: "https://nyctale.fr",
@@ -898,6 +906,10 @@ const en: BlogContent = {
       ],
       links: [
         {
+          label: "How much does a website cost for a tradesperson or small business in 2026?",
+          url: "/en/blog/how-much-does-a-website-cost-for-a-tradesperson-or-small-business",
+        },
+        {
           label: "Discover VoxCut → voxcutpro.com",
           url: "https://voxcutpro.com",
         },
@@ -972,6 +984,10 @@ const en: BlogContent = {
         },
       ],
       links: [
+        {
+          label: "How much does a website cost for a tradesperson or small business in 2026?",
+          url: "/en/blog/how-much-does-a-website-cost-for-a-tradesperson-or-small-business",
+        },
         {
           label: "Discover Nyctale → nyctale.fr",
           url: "https://nyctale.fr",

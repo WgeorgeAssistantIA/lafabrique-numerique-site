@@ -1049,4 +1049,116 @@ export const newPostsFr: BlogPost[] = [
       },
     ],
   },
+  {
+    id: "website-cost-tradesperson-sme-2026",
+    slug: "combien-coute-un-site-internet-pour-un-artisan-ou-une-tpe",
+    title: "Combien coûte un site internet pour un artisan ou une TPE en 2026 ?",
+    metaTitle: "Prix d'un site internet pour artisan ou TPE en 2026",
+    metaDescription:
+      "De quelques centaines à plusieurs milliers d'euros : ce que couvre le prix d'un site pour un artisan ou une TPE, les coûts annuels et les pièges à éviter.",
+    date: "2026-12-03",
+    dateLabel: "3 décembre 2026",
+    excerpt:
+      "Un site d'artisan peut coûter de quelques centaines à plusieurs milliers d'euros. Ce que le prix couvre vraiment, les frais récurrents qu'on oublie, et les questions à poser avant de signer un devis.",
+    tags: ["Site vitrine", "Artisans", "Prix"],
+    sections: [
+      {
+        h: "Introduction",
+        p: [
+          "Pour un artisan ou une TPE, un site vitrine coûte en pratique entre quelques centaines d'euros (outil à faire soi-même ou offre d'entrée de gamme) et plusieurs milliers d'euros (agence). Les budgets d'agence mesurés par les comparateurs se situent nettement plus haut que ce dont une petite entreprise locale a besoin : l'écart tient moins à la qualité qu'à ce que le prix inclut.",
+          "Cet article détaille ce qui fait varier le prix, les coûts annuels que les devis oublient souvent, et les questions à poser avant de s'engager. Nous donnons aussi, à titre d'exemple transparent, nos propres tarifs à Roanne : ils servent de repère, pas de conclusion.",
+        ],
+      },
+      {
+        h: "Quelles sont les fourchettes de prix en 2026 ?",
+        p: [
+          "Il n'existe pas de prix unique, mais trois grandes familles. La première est le site fait soi-même avec un constructeur en ligne : l'abonnement se compte généralement en quelques centaines d'euros par an selon les comparatifs publiés, mais le temps de conception, de rédaction et de réglage vous incombe.",
+          "La deuxième est le site réalisé par un indépendant ou une petite structure locale, pour un site d'une à cinq pages. Les tarifs publiés vont de quelques centaines d'euros pour une page unique à un millier d'euros ou un peu plus pour un site de quelques pages. C'est la famille adaptée à la plupart des artisans.",
+          "La troisième est l'agence. Le baromètre de La Fabrique du Net, qui agrège des budgets de projets, indique pour un site vitrine une médiane autour de 3 800 € et une fourchette courante de 2 000 € à 8 000 €. Ces chiffres portent sur des projets d'agence, souvent plus ambitieux (rédaction, identité visuelle, fonctionnalités) : ils ne décrivent pas le besoin type d'un plombier ou d'une coiffeuse. Notez aussi que La Fabrique du Net est un annuaire d'agences, sans lien avec La Fabrik Numérique.",
+        ],
+      },
+      {
+        h: "Qu'est-ce qui fait monter ou baisser le prix ?",
+        p: [
+          "Le nombre de pages d'abord : une page unique qui présente l'activité, les réalisations, les avis et un bouton d'appel suffit à beaucoup de métiers ; cinq pages (accueil, services, réalisations, à propos, contact) permettent de mieux se positionner sur plusieurs recherches.",
+          "Le contenu ensuite. Qui écrit les textes, qui fournit les photos ? Un site avec de vraies photos de chantier et des avis clients inspire davantage confiance qu'un site rempli de photos génériques, mais ce matériel doit exister. Quand il manque, il faut le prévoir : temps du prestataire, ou séance photo.",
+          "Les fonctionnalités enfin : prise de rendez-vous en ligne, devis automatisé, boutique, espace client. Chacune ajoute du développement et de la maintenance. Pour un artisan, un formulaire de contact et un numéro cliquable depuis le téléphone couvrent l'essentiel du besoin initial ; le reste peut venir plus tard si l'usage le justifie. Si vous hésitez entre un site simple et un outil plus complexe, voyez [site vitrine ou application web : comment choisir](/blog/site-vitrine-ou-application-web-comment-choisir).",
+        ],
+      },
+      {
+        h: "Quels coûts récurrents faut-il prévoir après la mise en ligne ?",
+        p: [
+          "C'est le point que les devis passent le plus souvent sous silence. Il y a d'abord le nom de domaine et l'hébergement : comptez environ 15 à 50 € par an pour un site simple. Une règle qui compte : ils doivent être à votre nom, sinon vous dépendez du prestataire pour récupérer votre site un jour.",
+          "Viennent ensuite la maintenance et les modifications. Un site statique de quelques pages demande peu d'entretien, mais vous voudrez sans doute changer un horaire, ajouter un chantier ou corriger un texte. Demandez comment ces modifications sont facturées : à la demande, au forfait annuel ou incluses. Chez nous, l'accompagnement après mise en ligne se fait à la demande, à 350 € par jour, ou en formule de suivi.",
+          "Méfiez-vous des abonnements mensuels où le site appartient au prestataire : le coût paraît faible au départ, mais il s'additionne sur plusieurs années, et en cas d'arrêt le site disparaît. Comparez toujours le coût sur trois ans, comme pour un [outil sur mesure ou un abonnement SaaS](/blog/outil-sur-mesure-ou-saas-cout-reel-sur-3-ans).",
+        ],
+      },
+      {
+        h: "Combien coûte un site chez La Fabrik Numérique, à titre d'exemple ?",
+        p: [
+          "Nos tarifs sont affichés sur le site. Un site d'une seule page démarre à 590 € HT, et un site vitrine jusqu'à cinq pages à 790 € HT. La conception sur mesure, l'affichage adapté au téléphone, l'optimisation pour Google et la mise en ligne sont inclus ; le nom de domaine et l'hébergement restent à votre nom, pour environ 15 à 50 € par an. Pour une application web ou un logiciel, le tarif de départ est plus élevé et fait l'objet d'un devis gratuit après un premier échange.",
+          "Ces prix s'adressent à un besoin simple : présenter une activité, rassurer, recevoir des demandes de devis. Ils ne conviennent pas à un projet avec boutique, réservation ou espace client : dans ce cas, le devis dépend du périmètre, et c'est normal. Le délai habituel pour un site vitrine est de deux à quatre semaines, selon la rapidité des validations et la disponibilité des contenus. Le détail est sur la page [site internet à Roanne](/site-internet-roanne).",
+        ],
+      },
+      {
+        h: "Quelles questions poser avant de signer un devis ?",
+        p: [
+          "• Le domaine et l'hébergement sont-ils à mon nom, et puis-je récupérer les fichiers du site si je change de prestataire ?",
+          "• Que comprend le prix : rédaction, photos, version mobile, mentions légales, formulaire de contact, référencement local ?",
+          "• Combien de tours de corrections sont inclus, et comment sont facturées les modifications après la mise en ligne ?",
+          "• Y a-t-il un abonnement mensuel, et que se passe-t-il à son arrêt ?",
+          "• Le site sera-t-il rapide sur mobile et lisible pour Google ? Demandez à voir un site déjà livré et testez-le sur votre téléphone.",
+          "Un prestataire sérieux répond à ces questions par écrit, sans détour. Pour comprendre comment votre site sera trouvé ensuite, notre article [SEO vs GEO](/blog/seo-vs-geo-visibilite-internet-2026) explique ce que visent aujourd'hui les moteurs de recherche et les assistants IA.",
+        ],
+      },
+      {
+        h: "Conclusion : le bon prix est celui qui couvre votre besoin réel",
+        p: [
+          "Pour un artisan ou une TPE, un site efficace n'a pas besoin d'un budget d'agence : une ou quelques pages claires, de vraies photos, des avis, un numéro cliquable et un référencement local sérieux suffisent à la plupart des métiers. Ce qui compte, c'est de comparer ce que chaque prix inclut, de garder la propriété de son domaine et de ses fichiers, et de chiffrer les coûts sur trois ans.",
+          "Si vous voulez un avis sur le périmètre qui vous convient, [contactez-nous](/#contact) : nous vous dirons ce dont vous avez besoin, y compris quand une solution à faire soi-même suffit.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Quel budget prévoir pour un site d'artisan ?",
+        a:
+          "De quelques centaines d'euros pour une page unique à un millier d'euros ou plus pour quelques pages chez un indépendant ; les agences se situent nettement plus haut. Ajoutez 15 à 50 € par an de domaine et d'hébergement.",
+      },
+      {
+        q: "Faut-il payer chaque année après la mise en ligne ?",
+        a:
+          "Oui, au minimum le nom de domaine et l'hébergement. La maintenance et les modifications dépendent du contrat : à la demande, au forfait ou en abonnement.",
+      },
+      {
+        q: "Un constructeur en ligne suffit-il ?",
+        a:
+          "Pour un besoin simple et si vous avez du temps, oui. Vous gagnez en budget initial mais vous prenez en charge la conception, les textes et le référencement.",
+      },
+      {
+        q: "Combien de temps faut-il pour créer un site vitrine ?",
+        a:
+          "Comptez généralement deux à quatre semaines, selon les contenus à fournir et la rapidité des validations.",
+      },
+      {
+        q: "Le site m'appartient-il ?",
+        a:
+          "Il le devrait : exigez que le domaine et l'hébergement soient à votre nom et que les fichiers vous soient remis. Méfiez-vous des abonnements où le site disparaît à l'arrêt du paiement.",
+      },
+    ],
+    links: [
+      {
+        label: "Site vitrine ou application web : comment choisir",
+        url: "/blog/site-vitrine-ou-application-web-comment-choisir",
+      },
+      {
+        label: "Outil sur mesure ou SaaS : le coût réel sur 3 ans",
+        url: "/blog/outil-sur-mesure-ou-saas-cout-reel-sur-3-ans",
+      },
+      {
+        label: "SEO vs GEO : la visibilité sur Internet en 2026",
+        url: "/blog/seo-vs-geo-visibilite-internet-2026",
+      },
+    ],
+  },
 ];
