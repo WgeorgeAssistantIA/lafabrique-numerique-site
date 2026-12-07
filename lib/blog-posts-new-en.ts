@@ -909,6 +909,10 @@ export const newPostsEn: BlogPost[] = [
     ],
     links: [
       {
+        label: "How to hide a game in a web page without frustrating visitors",
+        url: "/en/blog/how-to-hide-a-game-in-a-web-page-lessons-learned",
+      },
+      {
         label: "Why we build our own tools",
         url: "/en/blog/why-we-build-our-own-tools",
       },
@@ -1155,6 +1159,113 @@ export const newPostsEn: BlogPost[] = [
       {
         label: "SEO vs GEO: online visibility in 2026",
         url: "/en/blog/seo-vs-geo-online-visibility-2026",
+      },
+    ],
+  },
+  {
+    id: "hidden-game-web-page-2026",
+    slug: "how-to-hide-a-game-in-a-web-page-lessons-learned",
+    title: "How Do You Hide a Game in a Web Page Without Frustrating Visitors?",
+    metaTitle: "Hiding a Game in a Web Page: Lessons Learned",
+    metaDescription:
+      "Hidden quests on a games site: progressive hints, an anti-exit lock, difficulty by age. What we learned hiding 8 levels inside a web page.",
+    date: "2026-12-17",
+    dateLabel: "December 17, 2026",
+    excerpt:
+      "Hiding a game in a web page means promising a discovery without ever blocking anyone. Our choices, our mistakes and what we do not know yet, from three hidden 8-level quests.",
+    tags: ["Behind the scenes", "Games", "Lessons learned"],
+    sections: [
+      {
+        h: "Introduction",
+        p: [
+          "To hide a game in a web page without frustrating people, you need three things: a discovery rule that can be guessed, hints that arrive gradually if the visitor hesitates, and no action that makes them lose their progress by accident. Everything else is decoration.",
+          "We have just hidden an eight-level quest in each of three pages of our [escape games](/jeux/index-en.html) site: one for ages 5-10, one for teenagers and one for young adults. It rewards curiosity with a printable gift. This article covers the design choices, the mistakes and what we do not know yet. It deliberately does not say where the entry points are: that would spoil the game.",
+        ],
+      },
+      {
+        h: "Why hide a game instead of displaying it?",
+        p: [
+          "Because the category page has another job: presenting the games, reassuring parents and leading to the kits. A big Play the quest button would change how the page looks at first glance. A hidden quest leaves the page intact for visitors who are not looking, and gives a surprise to those who explore.",
+          "The risk is obvious: a game nobody finds does not exist. So we designed it as a gift, not as one more puzzle you must solve to move forward: you lose nothing by not seeing it. Whether visitors actually find it is another question. We track every level reached and every gift download, but it is too early to publish a discovery rate, and we would rather not invent one.",
+        ],
+      },
+      {
+        h: "How do you guide a visitor without giving away the answer?",
+        p: [
+          "Our first version had five levels, and the first tester found it had not much to search for. We moved to eight levels, including three challenges that can be done in any order: a visitor stuck on one can move on to another, which reduces frustration without shortening the game.",
+          "The version for ages 5-10 has almost no text: short rhymes, pictograms and a firefly that acts as a guide. When the child hesitates, hints rise in steps: after about ten seconds, a discreet shake; around thirty seconds, the firefly points to the right card; around a minute, the exact spot lights up. The child finds it alone if possible, and is never left stuck.",
+          "Each step unlocks the next one through a visible gesture, never a typed answer. A five-year-old does not type a password, and a hurried adult does not want to either.",
+        ],
+      },
+      {
+        h: "How do you adapt the difficulty to the age?",
+        p: [
+          "The three quests do not use the same mechanism. For children, it is a chase and objects to find. For teenagers and young adults, they are real challenges to handle: a cipher wheel to turn, mirrors to aim, a scale to spot a fake ingot, a line to draw in one stroke.",
+          "A critical review, done with an AI, pointed out the flaw in our first draft for teenagers: too much cryptography, too much reading. We set a rule: everything is solved by observation and manipulation, and nothing requires prior knowledge. Each challenge also has an i button that explains the principle in a few lines, for example how a cipher wheel works, with an example. Visitors learn something while playing, without it being a condition to move forward.",
+        ],
+      },
+      {
+        h: "What do you need to plan so the game is not spoiled?",
+        p: [
+          "The most important point is accidental exit. During a test, an unintended click on another adventure on the page made the player leave the quest. We added a lock: while the quest is in progress, links that leave the page are blocked, and a small padlock lets players lift it at any time.",
+          "Progress is kept in the browser: reloading does not reset the game. A button does the opposite, restarting, which helps when another family member wants to play on the same device. For visitors sensitive to animation, the reduced-motion version removes the firefly's dodges. And since a finger is less precise than a mouse, the detection area is a little wider on touch.",
+          "Sounds are synthesised in the browser rather than loaded from files: no licence to check, no file to host. Finally, we built an internal test mode that jumps to any level, because otherwise you cannot check level 8 without replaying the other seven.",
+        ],
+      },
+      {
+        h: "What mistakes did we make?",
+        p: [
+          "Several, all useful. A halo added around the owl moved it, and its frame cut off its ears. An image of a lantern and a snowflake, meant to suggest the North Pole, was incomprehensible to the tester: we replaced it with a rhyme and pictograms. More than once our fixes were invisible to the tester because of the browser cache: the version number is now part of the script address.",
+          "What we do not know yet matters just as much. At the time of writing, the quests have not been tried with a group of children, and we have no discovery or completion rate. That is the next step: compare how many visitors pass each level, then remove the levels where they give up. If you build a hidden game, measure progress level by level from day one: that is what tells you where people get lost.",
+        ],
+      },
+      {
+        h: "Conclusion: a hidden game is a gift, not a trap",
+        p: [
+          "A successful hidden game is found through a simple rule, guided by hints that step up gradually, and never punishes a misclick. The rest depends on age: little text and many gestures for young children, real challenges to handle for older players.",
+          "If you want to slip a game, a quiz or a surprise into your own site, [write to us](/en#contact): we will tell you honestly whether it makes sense for your business. And if you enjoy searching, the [games](/jeux/index-en.html) are there. We write about the tools we build ourselves in [why we build our own tools](/en/blog/why-we-build-our-own-tools).",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "How do you hide a game in a web page?",
+        a:
+          "Choose a discreet but guessable entry point, move the player forward with gestures rather than typed answers, and plan progressive hints. The game must stay optional: the page has to work without it.",
+      },
+      {
+        q: "Does a hidden game need a library or an engine?",
+        a:
+          "Not necessarily. Our quests are standalone JavaScript modules added to the page, with their own styles and sounds produced by the browser.",
+      },
+      {
+        q: "How do you stop a visitor from leaving the quest by mistake?",
+        a:
+          "By temporarily blocking links that leave the page during play, with a visible way to lift the lock, and by keeping progress in the browser.",
+      },
+      {
+        q: "How do you know whether visitors find the game?",
+        a:
+          "By recording events at each level reached and at the gift download, to see where visitors give up.",
+      },
+      {
+        q: "What ages are these quests for?",
+        a:
+          "The children's version is aimed at ages 5-10; two other versions exist for teenagers and young adults, with challenges to handle.",
+      },
+    ],
+    links: [
+      {
+        label: "Why we build our own tools",
+        url: "/en/blog/why-we-build-our-own-tools",
+      },
+      {
+        label: "Building software with AI: opportunities and limits",
+        url: "/en/blog/building-software-with-ai-opportunities-and-limits",
+      },
+      {
+        label: "Why users download an app without buying it",
+        url: "/en/blog/why-users-download-an-app-without-buying-it",
       },
     ],
   },

@@ -106,6 +106,10 @@ const fr: BlogContent = {
       ],
       links: [
         {
+          label: "Comment cacher un jeu dans une page web sans frustrer les visiteurs",
+          url: "/blog/comment-cacher-un-jeu-dans-une-page-web-retour-d-experience",
+        },
+        {
           label: "Découvrir VoxCut → voxcutpro.com",
           url: "https://voxcutpro.com",
         },
@@ -635,6 +639,10 @@ const en: BlogContent = {
         },
       ],
       links: [
+        {
+          label: "How to hide a game in a web page without frustrating visitors",
+          url: "/en/blog/how-to-hide-a-game-in-a-web-page-lessons-learned",
+        },
         {
           label: "Discover VoxCut → voxcutpro.com",
           url: "https://voxcutpro.com",

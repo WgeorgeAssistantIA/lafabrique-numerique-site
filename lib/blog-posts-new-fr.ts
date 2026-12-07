@@ -912,6 +912,10 @@ export const newPostsFr: BlogPost[] = [
     ],
     links: [
       {
+        label: "Comment cacher un jeu dans une page web sans frustrer les visiteurs",
+        url: "/blog/comment-cacher-un-jeu-dans-une-page-web-retour-d-experience",
+      },
+      {
         label: "Pourquoi nous construisons nos propres outils",
         url: "/blog/pourquoi-construire-ses-propres-outils",
       },
@@ -1161,4 +1165,112 @@ export const newPostsFr: BlogPost[] = [
       },
     ],
   },
+  {
+    id: "hidden-game-web-page-2026",
+    slug: "comment-cacher-un-jeu-dans-une-page-web-retour-d-experience",
+    title: "Comment cacher un jeu dans une page web sans frustrer les visiteurs ?",
+    metaTitle: "Cacher un jeu dans une page web : retour d'expérience",
+    metaDescription:
+      "Quêtes cachées sur un site de jeux : indices progressifs, verrou anti-sortie, difficulté par âge. Ce que nous avons appris en cachant 8 niveaux dans une page.",
+    date: "2026-12-17",
+    dateLabel: "17 décembre 2026",
+    excerpt:
+      "Cacher un jeu dans une page web, c'est promettre une découverte sans jamais bloquer personne. Nos choix, nos erreurs et ce que nous ne savons pas encore, tirés de trois quêtes cachées de 8 niveaux.",
+    tags: ["Coulisses", "Jeux", "Retour d'expérience"],
+    sections: [
+      {
+        h: "Introduction",
+        p: [
+          "Pour cacher un jeu dans une page web sans frustrer, il faut trois choses : une règle de découverte que l'on peut deviner, des indices qui arrivent progressivement si le visiteur hésite, et aucune action qui lui fasse perdre sa progression par accident. Le reste est du décor.",
+          "Nous venons de cacher une quête de huit niveaux dans chacune de trois pages de notre site de [jeux d'évasion](/jeux) : une pour les 5-10 ans, une pour les adolescents, une pour les jeunes adultes. Elle récompense la curiosité par un cadeau à imprimer. Cet article raconte les choix de conception, les erreurs et ce que nous ne savons pas encore. Il ne dit volontairement pas où se trouvent les entrées : ce serait gâcher le jeu.",
+        ],
+      },
+      {
+        h: "Pourquoi cacher un jeu plutôt que l'afficher ?",
+        p: [
+          "Parce que la page de catégorie a un autre travail : présenter les jeux, rassurer les parents et mener vers les kits. Un grand bouton « Jouer à la quête » changerait le premier regard sur la page. Une quête cachée la laisse intacte pour celui qui ne cherche pas, et offre une surprise à celui qui explore.",
+          "Le risque est évident : un jeu que personne ne trouve n'existe pas. Nous l'avons donc pensé comme un cadeau, pas comme une énigme de plus à résoudre pour avancer : on ne perd rien à ne pas le voir. Reste à savoir si les visiteurs le trouvent. Nous mesurons chaque niveau franchi et chaque téléchargement du cadeau, mais le recul est trop court pour publier un taux de découverte, et nous préférons ne pas en inventer un.",
+        ],
+      },
+      {
+        h: "Comment guider un visiteur sans lui montrer la solution ?",
+        p: [
+          "Notre première version avait cinq niveaux, et le premier testeur l'a jugée « pas trop à chercher ». Nous sommes passés à huit niveaux, dont trois épreuves à faire dans l'ordre que l'on veut : un visiteur bloqué sur l'une peut avancer sur une autre, ce qui réduit la frustration sans réduire la durée.",
+          "Pour la version des 5-10 ans, presque aucun texte : des rimes courtes, des pictogrammes, une luciole qui sert de guide. Quand l'enfant hésite, les indices montent par paliers : environ dix secondes plus tard, un tremblement discret ; vers trente secondes, la luciole désigne la bonne carte ; vers une minute, le point exact s'éclaire. L'enfant trouve seul s'il le peut, et n'est jamais laissé bloqué.",
+          "Chaque étape déverrouille la suivante par un geste visible, jamais par une saisie au clavier. Un enfant de cinq ans ne tape pas un mot de passe, et un adulte pressé n'en a pas envie non plus.",
+        ],
+      },
+      {
+        h: "Comment adapter la difficulté à l'âge ?",
+        p: [
+          "Les trois quêtes n'utilisent pas le même mécanisme. Chez les enfants, c'est une poursuite et des objets à trouver. Chez les adolescents et les jeunes adultes, ce sont de vraies épreuves à manipuler : un disque de chiffrement à tourner, des miroirs à orienter, une balance pour repérer un faux lingot, un trait à tracer d'un seul coup.",
+          "Une relecture critique, faite avec une IA, a pointé le défaut de notre premier jet pour les adolescents : trop de cryptographie, trop de lecture. Nous avons posé une règle : tout se résout par l'observation et la manipulation, rien ne demande de connaissances préalables. Chaque épreuve a aussi un bouton « i » qui explique en quelques lignes le principe, par exemple comment fonctionne un disque de chiffrement, avec un exemple. Le visiteur apprend quelque chose en jouant, sans que ce soit une condition pour avancer.",
+        ],
+      },
+      {
+        h: "Que faut-il prévoir pour ne pas gâcher la partie ?",
+        p: [
+          "Le point le plus important est la sortie accidentelle. Lors d'un essai, un clic involontaire sur une autre aventure de la page faisait quitter la quête. Nous avons ajouté un verrou : tant que la quête est en cours, les liens qui sortent de la page sont bloqués, et un petit cadenas permet de le lever à tout moment.",
+          "La progression est conservée dans le navigateur : un rechargement ne remet pas la partie à zéro. Un bouton permet à l'inverse de recommencer, utile quand un autre membre de la famille veut jouer sur le même appareil. Pour les visiteurs sensibles aux animations, la version « mouvement réduit » supprime les esquives de la luciole. Et comme un doigt est moins précis qu'une souris, la zone de détection est un peu plus large au toucher.",
+          "Les sons sont synthétisés dans le navigateur plutôt que chargés depuis des fichiers : aucune licence à vérifier, aucun fichier à héberger. Enfin, nous avons prévu un mode de test interne qui permet de sauter au niveau voulu, sinon on ne peut pas vérifier le niveau 8 sans rejouer les sept autres.",
+        ],
+      },
+      {
+        h: "Quelles erreurs avons-nous faites ?",
+        p: [
+          "Plusieurs, et toutes utiles. Un halo ajouté autour de la chouette la déplaçait, et son cadre découpait ses oreilles. Une image de lanterne et de flocon, qui devait suggérer le Pôle Nord, était incompréhensible pour le testeur : nous l'avons remplacée par une rime et des pictogrammes. Plusieurs fois, nos corrections étaient invisibles pour le testeur à cause du cache du navigateur : le numéro de version est maintenant dans l'adresse du script.",
+          "Ce que nous ne savons pas encore compte autant. Au moment d'écrire, les quêtes n'ont pas été essayées avec un groupe d'enfants, et nous n'avons aucun taux de découverte ni d'achèvement. C'est la prochaine étape : comparer le nombre de visiteurs qui franchissent chaque niveau, puis supprimer les niveaux où ils abandonnent. Si vous construisez un jeu caché, mesurez la progression niveau par niveau dès le premier jour : c'est ce qui dit où les gens se perdent.",
+        ],
+      },
+      {
+        h: "Conclusion : un jeu caché est un cadeau, pas un piège",
+        p: [
+          "Un jeu caché réussi se découvre avec une règle simple, se guide par des indices qui montent d'un cran, et ne punit jamais une erreur de clic. Le reste est affaire d'âge : peu de texte et beaucoup de gestes pour les petits, de vraies épreuves à manipuler pour les grands.",
+          "Si vous voulez glisser un jeu, un quiz ou une surprise dans votre propre site, [écrivez-nous](/#contact) : nous vous dirons honnêtement si cela a un intérêt pour votre activité. Et si vous aimez chercher, les [jeux](/jeux) sont là. Nous parlons des outils que nous construisons nous-mêmes dans [pourquoi nous construisons nos propres outils](/blog/pourquoi-construire-ses-propres-outils).",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Comment cacher un jeu dans une page web ?",
+        a:
+          "Choisissez un point d'entrée discret mais devinable, faites avancer le joueur par des gestes plutôt que des saisies, et prévoyez des indices progressifs. Le jeu doit rester facultatif : la page doit fonctionner sans lui.",
+      },
+      {
+        q: "Un jeu caché a-t-il besoin d'une bibliothèque ou d'un moteur ?",
+        a:
+          "Pas forcément. Nos quêtes sont des modules JavaScript autonomes ajoutés à la page, avec leurs styles et des sons produits par le navigateur.",
+      },
+      {
+        q: "Comment éviter qu'un visiteur quitte la quête par erreur ?",
+        a:
+          "En bloquant temporairement les liens qui sortent de la page pendant la partie, avec un moyen visible de lever ce verrou, et en conservant la progression dans le navigateur.",
+      },
+      {
+        q: "Comment savoir si les visiteurs trouvent le jeu ?",
+        a:
+          "En enregistrant des événements à chaque niveau franchi et au téléchargement du cadeau, pour voir où les visiteurs abandonnent.",
+      },
+      {
+        q: "Pour quels âges sont ces quêtes ?",
+        a:
+          "La version enfants vise les 5-10 ans ; deux autres versions existent pour les adolescents et les jeunes adultes, avec des épreuves à manipuler.",
+      },
+    ],
+    links: [
+      {
+        label: "Pourquoi nous construisons nos propres outils",
+        url: "/blog/pourquoi-construire-ses-propres-outils",
+      },
+      {
+        label: "Développer un logiciel avec l'IA : opportunités et limites",
+        url: "/blog/developper-un-logiciel-avec-l-ia-opportunites-et-limites",
+      },
+      {
+        label: "Pourquoi les utilisateurs téléchargent une application sans l'acheter",
+        url: "/blog/pourquoi-les-utilisateurs-telechargent-une-application-sans-l-acheter",
+      },
+    ],
+  },
 ];
+!
