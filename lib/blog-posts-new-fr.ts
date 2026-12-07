@@ -1273,4 +1273,3 @@ export const newPostsFr: BlogPost[] = [
     ],
   },
 ];
-!
