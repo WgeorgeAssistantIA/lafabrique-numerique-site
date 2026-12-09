@@ -1163,6 +1163,10 @@ export const newPostsFr: BlogPost[] = [
         label: "SEO vs GEO : la visibilité sur Internet en 2026",
         url: "/blog/seo-vs-geo-visibilite-internet-2026",
       },
+      {
+        label: "Site internet ou fiche Google Business : que choisir pour un artisan ?",
+        url: "/blog/site-internet-ou-fiche-google-business-que-choisir-pour-un-artisan",
+      },
     ],
   },
   {
@@ -1269,6 +1273,127 @@ export const newPostsFr: BlogPost[] = [
       {
         label: "Pourquoi les utilisateurs téléchargent une application sans l'acheter",
         url: "/blog/pourquoi-les-utilisateurs-telechargent-une-application-sans-l-acheter",
+      },
+    ],
+  },
+  {
+    id: "website-vs-google-business-profile-2026",
+    slug: "site-internet-ou-fiche-google-business-que-choisir-pour-un-artisan",
+    title: "Site internet ou fiche Google Business : que choisir pour un artisan ?",
+    metaTitle: "Site internet ou fiche Google Business pour un artisan",
+    metaDescription:
+      "La fiche Google ne remplace pas un site, et un site ne remplace pas la fiche : ce que fait chacun pour un artisan, les règles de Google à connaître et dans quel ordre s'y prendre.",
+    date: "2026-12-09",
+    dateLabel: "9 décembre 2026",
+    excerpt:
+      "Pour un artisan, la question n'est pas de choisir l'un ou l'autre mais de savoir par lequel commencer. Ce que fait la fiche Google, ce que seul un site apporte, les règles de Google à connaître et un ordre de marche simple.",
+    tags: ["Site vitrine", "Artisans", "Visibilité locale"],
+    sections: [
+      {
+        h: "Introduction",
+        p: [
+          "Pour un artisan, la fiche Google Business Profile et un site internet ne se remplacent pas : la fiche vous rend visible là où les clients cherchent un professionnel près de chez eux, le site est votre espace à vous, où vous contrôlez ce que vous dites et comment. Si vous n'avez rien du tout, commencez par la fiche, qui se crée en une soirée, puis ajoutez un site quand vous avez de quoi le remplir.",
+          "Cet article compare les deux, rappelle les règles de Google que nous avons relues sur ses pages d'aide, et propose un ordre pour s'y prendre. Nous vendons des sites : nous vous disons donc aussi quand la fiche suffit pour démarrer.",
+        ],
+      },
+      {
+        h: "Que fait une fiche Google Business Profile ?",
+        p: [
+          "La fiche est la présentation de votre entreprise sur les services de Google : nom, catégorie, téléphone, adresse ou zone desservie, et l'adresse de votre site si vous en avez un. Google présente le Business Profile comme gratuit sur sa page de présentation. D'après la page d'aide de création, les clients ne peuvent la trouver sur Google qu'une fois la validation effectuée.",
+          "Son atout, c'est le lieu où elle apparaît : au moment où quelqu'un cherche un plombier, un électricien ou un menuisier près de lui, votre entreprise peut s'afficher sans que vous ayez rien publié ailleurs. Nous ne chiffrons pas ce que cela rapporte, car cela dépend de votre métier, de votre ville et de la concurrence locale.",
+        ],
+      },
+      {
+        h: "Quelles règles de Google faut-il connaître avant de créer sa fiche ?",
+        p: [
+          "Si vous vous déplacez chez vos clients et ne les recevez pas dans vos locaux, Google parle d'établissement de services de proximité. Sa page d'aide est claire : si votre établissement ne peut pas recevoir du public, vous devez masquer son adresse, et la fiche n'affiche alors que votre zone desservie. Vous pouvez ajouter jusqu'à 20 zones (villes, codes postaux ou autres zones), mais pas définir la zone par un rayon autour de votre établissement. Google recommande de rester à deux heures de trajet ou moins.",
+          "Autres points de la même aide : une seule fiche par établissement dans une zone, sous peine, selon Google, de suspension du compte ; et un numéro de téléphone propre à l'établissement plutôt que celui d'un centre d'appels. Ces règles peuvent évoluer : relisez la page d'aide de Google le jour où vous créez la fiche.",
+        ],
+      },
+      {
+        h: "Que fait un site que la fiche ne fait pas ?",
+        p: [
+          "Le site vous appartient, la fiche reste chez Google. Sur votre site, vous décidez de la structure, du ton, des pages : présenter chaque prestation en détail, montrer vos réalisations avec de vraies photos, indiquer vos zones d'intervention, vos garanties et vos mentions légales. Sur la fiche, vous remplissez les champs que Google prévoit, dans le cadre qu'il fixe.",
+          "Il y a aussi la question de la dépendance. Une fiche est soumise aux règles et aux validations de Google ; si elle est suspendue ou mal vérifiée, vous n'avez aucun autre point d'ancrage. Un site avec un nom de domaine à votre nom reste le vôtre, et vous pouvez en faire l'adresse que vous imprimez sur vos camionnettes, vos devis et vos factures. C'est pourquoi nous conseillons de toujours garder le domaine et l'hébergement à votre nom, comme nous l'expliquons dans [combien coûte un site internet pour un artisan ou une TPE](/blog/combien-coute-un-site-internet-pour-un-artisan-ou-une-tpe).",
+        ],
+      },
+      {
+        h: "Par quoi commencer, selon votre situation ?",
+        p: [
+          "• Vous n'avez ni fiche ni site, et peu de temps : créez la fiche d'abord. C'est la démarche la plus courte pour être trouvé près de chez vous, et elle ne vous engage pas dans un budget.",
+          "• Vous avez une fiche mais pas de site : ajoutez un site d'une à cinq pages, puis renseignez son adresse sur la fiche. Les deux se renforcent : la fiche amène le visiteur, le site le rassure et répond à ses questions.",
+          "• Vous avez un site mais pas de fiche : créez la fiche sans attendre, et veillez à ce que le nom, le téléphone et l'adresse ou la zone soient les mêmes partout.",
+          "• Vous voulez présenter plusieurs métiers, des réalisations détaillées ou des tarifs : un site est nécessaire, la fiche ne suffira pas.",
+          "• Vous exercez uniquement en ligne : d'après les guides que nous avons consultés, Google n'accepte pas les activités exclusivement en ligne ; la fiche n'est donc pas pour vous, et le site devient votre seul point d'entrée. Vérifiez ce point sur les pages d'aide de Google.",
+        ],
+      },
+      {
+        h: "Comment remplir sa fiche sans risquer la suspension ?",
+        p: [
+          "Les consignes de Google, que nous avons relues, tiennent en quelques règles. Le nom doit être le nom réel de l'entreprise, tel que vos clients le connaissent et tel qu'il figure sur vos documents et votre site : pas de slogan, d'horaires, de téléphone, d'adresse web ou d'information géographique ajoutés au nom. Pour la catégorie, Google demande d'en choisir le moins possible, les plus précises possible, sans s'écarter de l'activité principale ; la catégorie principale peut être complétée par des catégories supplémentaires, mais elles ne servent pas à placer des mots-clés.",
+          "Pour le site, saisissez l'adresse complète, avec https://, et ne bloquez pas l'accès de Google à votre site. La description ne doit contenir aucun lien. Côté horaires, ceux de la fiche sont ceux où l'établissement reçoit ses clients ; Google indique que certains types d'établissements, par exemple ceux qui travaillent uniquement sur rendez-vous, ne devraient pas en afficher. Vérifiez ce point pour votre cas. Ajoutez enfin des photos : Google recommande des images de l'établissement et de ses services, et une photo de l'extérieur aide les clients à vous reconnaître.",
+          "Les avis demandent de la prudence. Selon les règles de Google sur les contenus, vous pouvez demander un avis à un client, mais pas offrir une remise, un paiement ou un service gratuit en échange, ni ne solliciter que les clients satisfaits, ni décourager les avis négatifs. Quant à la suspension, Google cite notamment l'adresse en boîte postale et l'établissement qui n'existe pas à l'adresse indiquée. Ces pages d'aide sont en partie traduites automatiquement : relisez-les au moment de créer la fiche.",
+        ],
+      },
+      {
+        h: "Faut-il choisir entre les deux ?",
+        p: [
+          "Non. La page de création de fiche demande d'ailleurs l'adresse du site web comme une étape du parcours : Google part du principe que les deux vont ensemble. Le bon réflexe est de les faire se répondre : même nom, même téléphone, mêmes zones, et un lien de l'un vers l'autre.",
+          "Si vous hésitez sur le périmètre du site (une page ou plusieurs, avec ou sans fonctions en plus), notre article [site vitrine ou application web : comment choisir](/blog/site-vitrine-ou-application-web-comment-choisir) vous aide à trancher, et [SEO vs GEO](/blog/seo-vs-geo-visibilite-internet-2026) explique comment votre site sera trouvé ensuite.",
+        ],
+      },
+      {
+        h: "Conclusion : la fiche pour être trouvé, le site pour être à vous",
+        p: [
+          "La fiche Google vous place là où l'on cherche un artisan près de chez soi ; le site est le seul espace que vous maîtrisez entièrement. Commencez par la fiche si vous partez de zéro, ajoutez un site dès que vous avez des réalisations et des services à détailler, et faites pointer l'un vers l'autre.",
+          "Si vous voulez un avis sur ce qui vous convient, [contactez-nous](/#contact) : nous vous dirons si la fiche suffit pour l'instant, y compris quand cela veut dire que vous n'avez pas besoin de nous.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "La fiche Google remplace-t-elle un site internet ?",
+        a:
+          "Non. Elle vous rend visible près de chez vous, mais elle reste soumise aux règles et aux validations de Google. Seul un site vous donne un espace dont vous gardez la maîtrise.",
+      },
+      {
+        q: "Peut-on avoir une fiche Google sans local ni vitrine ?",
+        a:
+          "Oui si vous vous déplacez chez vos clients : Google parle d'établissement de services de proximité, avec une adresse masquée et une zone desservie (jusqu'à 20 zones, pas de rayon).",
+      },
+      {
+        q: "La fiche Google est-elle gratuite ?",
+        a:
+          "Google la présente comme gratuite sur sa page de présentation. Vérifiez les conditions du jour sur ses pages d'aide.",
+      },
+      {
+        q: "Faut-il d'abord créer la fiche ou le site ?",
+        a:
+          "Si vous partez de zéro, la fiche, plus rapide à mettre en place. Ajoutez ensuite un site pour détailler vos prestations et vos réalisations.",
+      },
+      {
+        q: "Peut-on demander des avis à ses clients ?",
+        a:
+          "Oui, un avis qui reflète une vraie expérience. Selon les règles de Google, il est interdit d'offrir une remise ou un cadeau en échange, de ne solliciter que les clients satisfaits ou de décourager les avis négatifs.",
+      },
+      {
+        q: "Combien coûte un site pour un artisan ?",
+        a:
+          "Cela dépend du périmètre : voir notre article sur le prix d'un site pour un artisan ou une TPE, qui détaille les fourchettes et les coûts annuels.",
+      },
+    ],
+    links: [
+      {
+        label: "Combien coûte un site internet pour un artisan ou une TPE",
+        url: "/blog/combien-coute-un-site-internet-pour-un-artisan-ou-une-tpe",
+      },
+      {
+        label: "Site vitrine ou application web : comment choisir",
+        url: "/blog/site-vitrine-ou-application-web-comment-choisir",
+      },
+      {
+        label: "SEO vs GEO : la visibilité sur Internet en 2026",
+        url: "/blog/seo-vs-geo-visibilite-internet-2026",
       },
     ],
   },

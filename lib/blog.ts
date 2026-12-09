@@ -381,6 +381,10 @@ const fr: BlogContent = {
           url: "/blog/combien-coute-un-site-internet-pour-un-artisan-ou-une-tpe",
         },
         {
+          label: "Site internet ou fiche Google Business : que choisir pour un artisan ?",
+          url: "/blog/site-internet-ou-fiche-google-business-que-choisir-pour-un-artisan",
+        },
+        {
           label: "Découvrir VoxCut → voxcutpro.com",
           url: "https://voxcutpro.com",
         },
@@ -458,6 +462,10 @@ const fr: BlogContent = {
         {
           label: "Combien coûte un site internet pour un artisan ou une TPE en 2026 ?",
           url: "/blog/combien-coute-un-site-internet-pour-un-artisan-ou-une-tpe",
+        },
+        {
+          label: "Site internet ou fiche Google Business : que choisir pour un artisan ?",
+          url: "/blog/site-internet-ou-fiche-google-business-que-choisir-pour-un-artisan",
         },
         {
           label: "Découvrir Nyctale → nyctale.fr",
@@ -918,6 +926,10 @@ const en: BlogContent = {
           url: "/en/blog/how-much-does-a-website-cost-for-a-tradesperson-or-small-business",
         },
         {
+          label: "Website or Google Business Profile: which one should a tradesperson choose?",
+          url: "/en/blog/website-or-google-business-profile-which-one-for-a-tradesperson",
+        },
+        {
           label: "Discover VoxCut → voxcutpro.com",
           url: "https://voxcutpro.com",
         },
@@ -995,6 +1007,10 @@ const en: BlogContent = {
         {
           label: "How much does a website cost for a tradesperson or small business in 2026?",
           url: "/en/blog/how-much-does-a-website-cost-for-a-tradesperson-or-small-business",
+        },
+        {
+          label: "Website or Google Business Profile: which one should a tradesperson choose?",
+          url: "/en/blog/website-or-google-business-profile-which-one-for-a-tradesperson",
         },
         {
           label: "Discover Nyctale → nyctale.fr",

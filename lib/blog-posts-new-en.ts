@@ -1160,6 +1160,10 @@ export const newPostsEn: BlogPost[] = [
         label: "SEO vs GEO: online visibility in 2026",
         url: "/en/blog/seo-vs-geo-online-visibility-2026",
       },
+      {
+        label: "Website or Google Business Profile: which one should a tradesperson choose?",
+        url: "/en/blog/website-or-google-business-profile-which-one-for-a-tradesperson",
+      },
     ],
   },
   {
@@ -1266,6 +1270,127 @@ export const newPostsEn: BlogPost[] = [
       {
         label: "Why users download an app without buying it",
         url: "/en/blog/why-users-download-an-app-without-buying-it",
+      },
+    ],
+  },
+  {
+    id: "website-vs-google-business-profile-2026",
+    slug: "website-or-google-business-profile-which-one-for-a-tradesperson",
+    title: "Website or Google Business Profile: Which One Should a Tradesperson Choose?",
+    metaTitle: "Website or Google Business Profile for a Tradesperson",
+    metaDescription:
+      "A Google profile does not replace a website, and a website does not replace the profile: what each does for a tradesperson, Google's rules to know and the order to follow.",
+    date: "2026-12-09",
+    dateLabel: "December 9, 2026",
+    excerpt:
+      "For a tradesperson the question is not one or the other but which to start with. What the Google profile does, what only a website gives you, the rules to know and a simple order of work.",
+    tags: ["Showcase website", "Tradespeople", "Local visibility"],
+    sections: [
+      {
+        h: "Introduction",
+        p: [
+          "For a tradesperson, a Google Business Profile and a website do not replace each other: the profile makes you visible where customers look for a professional nearby, and the website is your own space, where you control what you say and how. If you have neither, start with the profile, which can be set up in an evening, then add a website once you have something to put on it.",
+          "This article compares the two, recalls the Google rules we re-read on its help pages, and suggests an order of work. We sell websites, so we also tell you when the profile is enough to get started.",
+        ],
+      },
+      {
+        h: "What does a Google Business Profile do?",
+        p: [
+          "The profile is the presentation of your business on Google's services: name, category, phone number, address or service area, and your website address if you have one. Google presents Business Profile as free on its introduction page. According to the help page on creating a profile, customers can only find it on Google once it has been verified.",
+          "Its strength is where it appears: when someone searches for a plumber, an electrician or a carpenter nearby, your business can show up without you having published anything elsewhere. We do not put a figure on what that brings in, because it depends on your trade, your town and local competition.",
+        ],
+      },
+      {
+        h: "Which Google rules should you know before creating a profile?",
+        p: [
+          "If you travel to your customers and do not receive them at your premises, Google calls it a service-area business. Its help page is clear: if your business cannot receive the public, you must hide its address, and the profile then shows only your service area. You can add up to 20 areas (cities, postal codes or other areas), but you cannot define the area as a radius around your business. Google recommends staying within two hours of travel or less.",
+          "Other points from the same help: one profile per business in an area, otherwise Google says it may suspend the account; and a phone number specific to the business rather than a call centre's. These rules can change: read Google's help page again the day you create your profile.",
+        ],
+      },
+      {
+        h: "What does a website do that the profile does not?",
+        p: [
+          "The website belongs to you; the profile stays with Google. On your website you decide the structure, the tone and the pages: describe each service in detail, show your work with real photos, list your areas, your guarantees and your legal notices. On the profile you fill in the fields Google provides, inside the frame it sets.",
+          "There is also the question of dependence. A profile is subject to Google's rules and checks; if it is suspended or poorly verified, you have no other anchor. A website with a domain name in your own name stays yours, and you can make it the address you print on your vans, quotes and invoices. That is why we always advise keeping the domain and hosting in your name, as we explain in [how much a website costs for a tradesperson or small business](/en/blog/how-much-does-a-website-cost-for-a-tradesperson-or-small-business).",
+        ],
+      },
+      {
+        h: "Which should you start with, depending on your situation?",
+        p: [
+          "• You have neither profile nor website, and little time: create the profile first. It is the shortest way to be found near you, and it does not commit you to a budget.",
+          "• You have a profile but no website: add a site of one to five pages, then enter its address on the profile. The two reinforce each other: the profile brings the visitor, the website reassures them and answers their questions.",
+          "• You have a website but no profile: create the profile without waiting, and make sure the name, phone number and address or area are the same everywhere.",
+          "• You want to present several trades, detailed projects or prices: you need a website, the profile will not be enough.",
+          "• You work online only: according to the guides we consulted, Google does not accept exclusively online activities, so the profile is not for you and the website becomes your only entry point. Check this on Google's help pages.",
+        ],
+      },
+      {
+        h: "How do you fill in your profile without risking suspension?",
+        p: [
+          "Google's guidelines, which we re-read, boil down to a few rules. The name must be the real name of the business, as your customers know it and as it appears on your documents and website: no slogan, hours, phone number, web address or geographic information added to the name. For the category, Google asks you to choose as few as possible, as precise as possible, without straying from the main activity; the primary category can be completed by additional categories, but they are not meant for placing keywords.",
+          "For the website, enter the full address, including https://, and do not block Google from accessing your site. The description must not contain any link. As for hours, those on the profile are the hours when the business receives customers; Google says some types of business, for example those that work by appointment only, should not display any. Check this for your case. Finally, add photos: Google recommends images of the business and its services, and a photo of the exterior helps customers recognise you.",
+          "Reviews call for caution. Under Google's content rules, you may ask a customer for a review, but you may not offer a discount, a payment or a free service in exchange, nor ask only satisfied customers, nor discourage negative reviews. As for suspension, Google notably cites a PO box address and a business that does not exist at the stated address. These help pages are partly machine-translated: read them again when you create your profile.",
+        ],
+      },
+      {
+        h: "Do you have to choose between the two?",
+        p: [
+          "No. The profile creation page actually asks for the website address as a step in the process: Google assumes the two go together. The right reflex is to make them answer each other: same name, same phone number, same areas, and a link from one to the other.",
+          "If you are unsure about the scope of the website (one page or several, with or without extra features), our article [showcase website or web app: how to choose](/en/blog/showcase-website-or-web-app-how-to-choose) helps you decide, and [SEO vs GEO](/en/blog/seo-vs-geo-online-visibility-2026) explains how your site will be found afterwards.",
+        ],
+      },
+      {
+        h: "Conclusion: the profile to be found, the website to be yours",
+        p: [
+          "The Google profile puts you where people look for a tradesperson nearby; the website is the only space you fully control. Start with the profile if you are starting from zero, add a website as soon as you have projects and services to detail, and make each point to the other.",
+          "If you want an opinion on what suits you, [contact us](/en#contact): we will tell you whether the profile is enough for now, even when that means you do not need us.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Does a Google profile replace a website?",
+        a:
+          "No. It makes you visible nearby, but it stays subject to Google's rules and checks. Only a website gives you a space you control.",
+      },
+      {
+        q: "Can you have a Google profile without a shop or premises?",
+        a:
+          "Yes if you travel to your customers: Google calls it a service-area business, with a hidden address and a service area (up to 20 areas, no radius).",
+      },
+      {
+        q: "Is the Google profile free?",
+        a:
+          "Google presents it as free on its introduction page. Check the current conditions on its help pages.",
+      },
+      {
+        q: "Should you create the profile or the website first?",
+        a:
+          "If you are starting from zero, the profile, which is quicker to set up. Then add a website to detail your services and your projects.",
+      },
+      {
+        q: "Can you ask customers for reviews?",
+        a:
+          "Yes, for a review that reflects a real experience. Under Google's rules you may not offer a discount or a gift in exchange, ask only satisfied customers, or discourage negative reviews.",
+      },
+      {
+        q: "How much does a website cost for a tradesperson?",
+        a:
+          "It depends on the scope: see our article on the price of a website for a tradesperson or small business, which details the ranges and yearly costs.",
+      },
+    ],
+    links: [
+      {
+        label: "How much does a website cost for a tradesperson or small business in 2026?",
+        url: "/en/blog/how-much-does-a-website-cost-for-a-tradesperson-or-small-business",
+      },
+      {
+        label: "Showcase website or web app: how to choose",
+        url: "/en/blog/showcase-website-or-web-app-how-to-choose",
+      },
+      {
+        label: "SEO vs GEO: online visibility in 2026",
+        url: "/en/blog/seo-vs-geo-online-visibility-2026",
       },
     ],
   },
