@@ -280,7 +280,7 @@ const fr: BlogContent = {
           h: "Le fichier llms.txt améliore-t-il la visibilité sur Google ?",
           p: [
             "Le fichier /llms.txt a fait beaucoup de bruit en 2025. La réalité est plus nuancée : Google a confirmé explicitement que Google Search — y compris ses fonctionnalités génératives — ignore totalement ce fichier. Ce n'est ni une pénalité, ni un bonus, ça ne change rien pour Google.",
-            "Ce fichier peut rester pertinent pour d'autres crawlers IA qui n'indexent pas comme Google. La recommandation raisonnable : créer un /llms.txt simple à la racine du site si cela prend cinq minutes, sans jamais le considérer comme un levier de visibilité prioritaire.",
+            "Ce fichier peut rester pertinent pour d'autres crawlers IA qui n'indexent pas comme Google. La recommandation raisonnable : créer un /llms.txt simple à la racine du site si cela prend cinq minutes, sans jamais le considérer comme un levier de visibilité prioritaire. Nous détaillons ce que nous avons mesuré dans [llms.txt : utile ou pas ?](/blog/llms-txt-utile-ou-pas-ce-que-nous-avons-mesure).",
           ],
         },
         {
@@ -825,7 +825,7 @@ const en: BlogContent = {
           h: "Does llms.txt improve visibility on Google?",
           p: [
             "The /llms.txt file made a lot of noise in 2025. The reality is more nuanced: Google has explicitly confirmed that Google Search — including its generative features — completely ignores this file. It's neither a penalty nor a bonus; it changes nothing for Google.",
-            "The file can still be relevant for other AI crawlers that don't index the way Google does. The reasonable approach: create a simple /llms.txt at the site root if it takes five minutes, but never treat it as a priority visibility lever.",
+            "The file can still be relevant for other AI crawlers that don't index the way Google does. The reasonable approach: create a simple /llms.txt at the site root if it takes five minutes, but never treat it as a priority visibility lever. We detail what we measured in [llms.txt: useful or not?](/en/blog/llms-txt-useful-or-not-what-we-measured).",
           ],
         },
         {

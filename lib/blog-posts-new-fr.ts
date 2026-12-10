@@ -1397,4 +1397,118 @@ export const newPostsFr: BlogPost[] = [
       },
     ],
   },
+  {
+    id: "llms-txt-useful-or-not-2026",
+    slug: "llms-txt-utile-ou-pas-ce-que-nous-avons-mesure",
+    title: "llms.txt : utile ou pas ? Ce que nous avons mesuré sur nos propres sites",
+    metaTitle: "llms.txt : utile ou pas ? Ce que nous avons mesuré",
+    metaDescription:
+      "Ce qu'est llms.txt, ce que nous avons fait sur six sites, ce que nous avons pu (ou pas) mesurer, ce que disent les études et Google, et s'il vaut la peine d'en ajouter un.",
+    date: "2026-12-10",
+    dateLabel: "10 décembre 2026",
+    excerpt:
+      "llms.txt coûte peu à ajouter et rien ne prouve qu'il apporte de la visibilité. Ce que c'est, ce que nous avons fait sur nos six sites, ce que nous n'avons pas pu mesurer, et quand il vaut cinq minutes.",
+    tags: ["GEO", "Recherche IA", "llms.txt"],
+    sections: [
+      {
+        h: "Introduction",
+        p: [
+          "Pour un site d'entreprise ordinaire, llms.txt coûte peu à ajouter et rien ne prouve solidement qu'il apporte de la visibilité dans les réponses des IA. Ajoutez-le si vous pouvez le garder exact, mais n'en attendez rien. C'est notre position, et cet article explique d'où elle vient.",
+          "Nous publions un fichier llms.txt sur nos propres sites depuis septembre : nous ne parlons donc pas de loin. Ci-dessous : ce qu'est ce fichier, ce que nous avons fait, ce que nous avons réussi à mesurer (très peu) et ce que disent les grandes études. Quand nous n'avons pas vérifié nous-mêmes, nous le disons.",
+        ],
+      },
+      {
+        h: "Qu'est-ce que llms.txt, exactement ?",
+        p: [
+          "llms.txt est un fichier texte écrit en Markdown, placé à la racine d'un site, à l'adresse /llms.txt. Selon Ahrefs, l'idée a été proposée en 2024 par Jeremy Howard, d'Answer.AI. Le fichier donne un titre, un résumé du site en une phrase, puis de courtes listes de liens vers les pages importantes, chacune avec quelques mots de description.",
+          "Ce n'est pas robots.txt. Le fichier robots.txt indique ce que les robots ont le droit de récupérer ; llms.txt est un guide de lecture choisi, et rien n'oblige un robot à le lire. Le nôtre, pour La Fabrik Numérique, fait 22 lignes : un titre, une phrase de résumé, les pages principales, les produits que nous construisons, quelques faits clés et un contact.",
+        ],
+      },
+      {
+        h: "Qu'avons-nous fait sur nos propres sites ?",
+        p: [
+          "Nos dépôts montrent que des fichiers llms.txt ont été ajoutés à La Fabrik, VoxCut, VectorPop, Nyctale et InOneShot le 8 septembre 2026, et VidScope en sert un aussi. Nous les avons vérifiés le 10 décembre : les six répondent en HTTP 200, en texte brut, entre 803 et 2 829 octets.",
+          "Les écrire a pris peu de temps. Le vrai coût, c'est l'entretien : quand VoxCut est passé à un prix unique de 39 € le 25 novembre, il a fallu mettre à jour le llms.txt avec le site, sinon il aurait indiqué aux machines un prix que le site n'affiche plus. Un fichier qui s'éloigne du site est pire que pas de fichier.",
+        ],
+      },
+      {
+        h: "Qu'avons-nous pu mesurer ?",
+        p: [
+          "Très peu, et nous préférons le dire. D'abord, nous avons cherché à savoir si des robots demandent ces fichiers. Nous avons interrogé les journaux de notre hébergeur sur le mot llms pour les dernières 24 heures : aucune entrée. Nous n'en concluons rien : cela peut signifier que personne n'est venu, ou que les requêtes sur des fichiers statiques n'y sont tout simplement pas listées. Cela ne prouve rien dans un sens ni dans l'autre.",
+          "Ensuite, côté résultats. VoxCut a un llms.txt depuis le 8 septembre. Le 5 octobre, nous avons fait six requêtes anonymes sur ChatGPT à propos des outils de suppression de silences : VoxCut n'a été recommandé sur aucune des requêtes génériques, même si l'assistant le décrivait correctement quand on le nommait. C'est un test, six requêtes, sans groupe témoin. Il ne prouve pas que le fichier est inutile, mais nous n'avons vu aucun signe qu'il ait aidé.",
+          "Enfin, ce qui a réellement bougé dans la Search Console. En octobre, un de nos articles sur la visibilité dans la recherche IA a recueilli 201 impressions sur 90 jours. Ce que nous avons modifié, ce sont des titres et des réponses directes dans le texte, pas le fichier llms.txt. De tout ce que nous avons fait, c'est le contenu qui se voit dans les chiffres.",
+        ],
+      },
+      {
+        h: "Que disent les études et Google ?",
+        p: [
+          "La plus grande étude que nous ayons trouvée vient d'Ahrefs, sur environ 137 000 domaines. D'après son résumé, environ 28 % des sites publient un llms.txt, et pour 97 % des fichiers valides aucune requête n'a été enregistrée en mai. Le même résumé indique que 77 % des robots qui ont récupéré un fichier n'étaient pas des outils d'IA. Ahrefs note lui-même que son échantillon est plutôt technique et familier du SEO : le taux d'adoption est donc probablement un plafond. Lisez [l'étude d'Ahrefs](https://ahrefs.com/fr/blog/llmstxt-study/) vous-même : nous avons travaillé à partir de résumés de résultats de recherche, pas des données brutes.",
+          "Côté Google, Ahrefs rapporte que John Mueller a décrit llms.txt comme non conçu pour la recherche, plutôt comme une béquille pour les outils de code IA qui lisent la documentation des développeurs. C'est un compte rendu de seconde main. Nous traitons le même point dans notre article sur [le SEO et le GEO](/blog/seo-vs-geo-visibilite-internet-2026) : à notre connaissance, Google Search n'utilise pas ce fichier.",
+          "Tout le monde n'est pas aussi négatif. Contentful, par exemple, juge le fichier à surveiller et parfois à tester, tant qu'il ne détourne pas d'un travail qui améliore déjà la découverte du contenu. Gardez en tête que la plupart de ces sources sont des éditeurs d'outils SEO, qui ont leurs propres intérêts.",
+        ],
+      },
+      {
+        h: "Faut-il donc en ajouter un ?",
+        p: [
+          "Oui, si trois conditions sont réunies. Cela vous prend cinq minutes. Vous le gardez identique à ce que dit le site : mêmes prix, mêmes noms de produits, vraies adresses, pas de superlatifs marketing. Et vous n'en attendez rien en retour. Cela a plus de sens pour un site de documentation ou de contenu technique, d'où vient l'idée.",
+          "Non, si vous espérez du classement ou des citations, ou si quelqu'un vous vend ce fichier comme une prestation. Et ne le laissez pas vide : dans les notes que nous avons prises en octobre sur l'audit Agentic Browsing de Chrome, un llms.txt vide compte comme un échec alors qu'un fichier absent n'est pas compté. Un fichier court et exact, ou pas de fichier.",
+        ],
+      },
+      {
+        h: "Qu'est-ce qui compte davantage pour être cité par les IA ?",
+        p: [
+          "D'après notre expérience, les bases comptent davantage. Vérifiez que robots.txt ne bloque pas les robots par accident : le nôtre autorise tout sauf /api/. Mettez la réponse directe dans le premier paragraphe de chaque page, dans un HTML lisible sans exécuter de scripts. Dites clairement qui vous êtes et ce que vous faites, partout : pour VoxCut, dont le nom est partagé par plusieurs produits sans rapport, le décrire de la même façon sur chaque page a été notre principal enseignement.",
+          "Il y a ensuite ce que vous ne contrôlez pas : les mentions sur d'autres sites, sur lesquelles les assistants s'appuient pour comparer les options. Nos guides détaillent cela : [rendre son entreprise visible dans les moteurs de recherche IA](/blog/rendre-son-entreprise-visible-dans-les-moteurs-de-recherche-ia) et [faire apparaître son app dans les résultats des IA](/blog/faire-apparaitre-son-app-dans-les-resultats-des-ia).",
+        ],
+      },
+      {
+        h: "Conclusion : cinq minutes, aucune promesse",
+        p: [
+          "llms.txt est un fichier inoffensif, peu coûteux, aux bénéfices non prouvés. Ajoutez-le s'il est facile à garder exact, et mettez votre vraie énergie dans le contenu et dans une description claire de vous-même ailleurs sur le web. Nous relirons nos journaux et nos tests dans quelques mois et mettrons cet article à jour si quelque chose change.",
+          "Si vous voulez un second avis sur la visibilité de votre site, [contactez-nous](/#contact) : nous vous dirons honnêtement ce qui vaut la peine d'être fait.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Qu'est-ce qu'un fichier llms.txt ?",
+        a:
+          "Un fichier Markdown à la racine d'un site (/llms.txt) qui résume le site et liste ses pages clés pour les outils d'IA. C'est une proposition de 2024, pas un standard officiel.",
+      },
+      {
+        q: "llms.txt améliore-t-il mon classement sur Google ?",
+        a:
+          "Rien ne le prouve. À notre connaissance Google Search ne l'utilise pas, et Ahrefs rapporte une déclaration de Google selon laquelle il n'est pas conçu pour la recherche.",
+      },
+      {
+        q: "ChatGPT ou d'autres assistants lisent-ils llms.txt ?",
+        a:
+          "Aucun grand fournisseur ne s'est engagé à l'utiliser, et les études que nous avons lues constatent que très peu de fichiers sont demandés. Nous n'avons pas pu vérifier nos propres journaux.",
+      },
+      {
+        q: "llms.txt, est-ce la même chose que robots.txt ?",
+        a:
+          "Non. robots.txt indique aux robots ce qu'ils peuvent récupérer. llms.txt est un guide choisi de votre contenu, et rien n'oblige un robot à le suivre.",
+      },
+      {
+        q: "Un llms.txt vide peut-il nuire ?",
+        a:
+          "D'après nos notes sur l'audit Agentic Browsing de Chrome, un fichier vide compte comme un échec, un fichier absent n'est pas compté. Publiez un fichier court et exact, ou rien.",
+      },
+    ],
+    links: [
+      {
+        label: "SEO vs GEO : la visibilité sur Internet en 2026",
+        url: "/blog/seo-vs-geo-visibilite-internet-2026",
+      },
+      {
+        label: "Rendre son entreprise visible dans les moteurs de recherche IA",
+        url: "/blog/rendre-son-entreprise-visible-dans-les-moteurs-de-recherche-ia",
+      },
+      {
+        label: "Faire apparaître son app dans les résultats des IA",
+        url: "/blog/faire-apparaitre-son-app-dans-les-resultats-des-ia",
+      },
+    ],
+  },
 ];

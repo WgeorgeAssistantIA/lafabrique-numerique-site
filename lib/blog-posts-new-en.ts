@@ -1394,4 +1394,118 @@ export const newPostsEn: BlogPost[] = [
       },
     ],
   },
+  {
+    id: "llms-txt-useful-or-not-2026",
+    slug: "llms-txt-useful-or-not-what-we-measured",
+    title: "llms.txt: Useful or Not? What We Measured on Our Own Sites",
+    metaTitle: "llms.txt: useful or not? What we measured",
+    metaDescription:
+      "What llms.txt is, what we did on six sites, what we could and could not measure, what the studies and Google say, and whether a small business should bother adding one.",
+    date: "2026-12-10",
+    dateLabel: "December 10, 2026",
+    excerpt:
+      "llms.txt is cheap to add and there is no solid evidence it brings visibility. What it is, what we did on our six sites, what we could not measure, and when it is worth five minutes.",
+    tags: ["GEO", "AI search", "llms.txt"],
+    sections: [
+      {
+        h: "Introduction",
+        p: [
+          "For an ordinary business website, llms.txt is cheap to add and there is no solid evidence that it brings visibility in AI answers. Add it if you can keep it accurate, but do not expect anything from it. That is our position, and this article explains where it comes from.",
+          "We have published a llms.txt file on our own sites since September, so we are not writing from the sidelines. Below: what the file is, what we did, what we managed to measure (very little) and what the larger studies say. Where we did not check something ourselves, we say so.",
+        ],
+      },
+      {
+        h: "What is llms.txt, exactly?",
+        p: [
+          "llms.txt is a plain text file written in Markdown and placed at the root of a website, at /llms.txt. According to Ahrefs, the idea was proposed in 2024 by Jeremy Howard of Answer.AI. The file gives a title, a one-line summary of the site, then short lists of links to the pages that matter, each with a few words of description.",
+          "It is not robots.txt. The robots.txt file says what crawlers may or may not fetch; llms.txt is a curated reading guide, and nothing forces any crawler to read it. Ours for La Fabrik Numérique is 22 lines: a title, a summary sentence, a list of main pages, the products we build, a few key facts and a contact line.",
+        ],
+      },
+      {
+        h: "What did we do on our own sites?",
+        p: [
+          "Our repositories show that llms.txt files were added to La Fabrik, VoxCut, VectorPop, Nyctale and InOneShot on September 8, 2026, and VidScope serves one too. We checked them on December 10: all six return HTTP 200 as plain text, between 803 and 2,829 bytes.",
+          "Writing them took little time. The real cost is upkeep: when VoxCut moved to a single 39 € price on November 25, the llms.txt had to be updated along with the site, otherwise it would have told machines a price the site no longer shows. A file that drifts away from the site is worse than no file.",
+        ],
+      },
+      {
+        h: "What could we measure?",
+        p: [
+          "Very little, and we prefer to say so. First, we tried to see whether any bot requests the files. We queried our hosting logs for the word llms over the last 24 hours and got no entries. We cannot conclude anything from that: it may mean nobody came, or that requests for static files simply are not listed there. It proves nothing either way.",
+          "Second, the results side. VoxCut has had a llms.txt since September 8. On October 5 we ran six anonymous ChatGPT queries about silence removal tools: VoxCut was recommended on none of the generic ones, although the assistant described it correctly when asked for it by name. That is one test, six queries, no control group. It does not show the file is useless, but we saw no sign that it helped.",
+          "Third, what actually moved in Search Console. In October, an article of ours about AI search visibility collected 201 impressions over 90 days. What we changed there were titles and direct answers in the text, not the llms.txt file. Of everything we did, the content is what shows up in the numbers.",
+        ],
+      },
+      {
+        h: "What do the studies and Google say?",
+        p: [
+          "The largest study we found comes from Ahrefs, on about 137,000 domains. According to its summary, around 28 % of the sites publish a llms.txt, and for 97 % of the valid files no request at all was recorded in May. The same summary says that 77 % of the bots that did fetch a file were not AI tools. Ahrefs itself notes that its sample leans technical and SEO-aware, so the adoption figure is probably an upper bound. Read [the Ahrefs study](https://ahrefs.com/blog/llmstxt-study/) yourself: we worked from search-result summaries, not from the raw data.",
+          "On Google's side, Ahrefs reports that John Mueller described llms.txt as not made for search and rather as a crutch for AI coding tools reading developer documentation. That is a second-hand account. We cover the same point in our article on [SEO versus GEO](/en/blog/seo-vs-geo-online-visibility-2026): as far as we know, Google Search does not use the file.",
+          "Not everyone is so negative. Contentful, for example, considers the file worth watching and sometimes testing, as long as it does not distract from work that already improves content discovery. Keep in mind that most of these sources are SEO vendors, with their own interests.",
+        ],
+      },
+      {
+        h: "So should you add one?",
+        p: [
+          "Yes, if three conditions hold. It takes you five minutes. You will keep it identical to what the site says: same prices, same product names, real URLs, no marketing superlatives. And you expect nothing in return. It makes more sense for a site with documentation or technical content, which is where the idea comes from.",
+          "No, if you hope for rankings or citations, or if someone is selling you the file as a service. And do not leave it empty: in the notes we took in October on Chrome's Agentic Browsing audit, an empty llms.txt counts as a failure while a missing file does not count. A short, accurate file or no file at all.",
+        ],
+      },
+      {
+        h: "What matters more for being cited by AI tools?",
+        p: [
+          "In our experience, the basics matter more. Make sure robots.txt does not block crawlers by accident: ours allows everything except /api/. Put the direct answer in the first paragraph of each page, in HTML that is readable without running scripts. State clearly who you are and what you do, everywhere: with VoxCut, which shares its name with several unrelated products, describing it the same way on every page was our main lesson.",
+          "Then there is what you do not control: mentions on other sites, which assistants lean on when they compare options. Our guides cover this in more detail: [how to make your business visible in AI search engines](/en/blog/how-to-make-your-business-visible-in-ai-search-engines) and [how to get your app featured in AI search results](/en/blog/how-to-get-your-app-featured-in-ai-search-results).",
+        ],
+      },
+      {
+        h: "Conclusion: five minutes, no promises",
+        p: [
+          "llms.txt is a harmless, cheap file with unproven benefits. Add it if it is easy to keep accurate, and spend your real effort on content and on being clearly described elsewhere on the web. We will re-read our own logs and tests in a few months and update this article if anything changes.",
+          "If you want a second opinion on your site's visibility, [contact us](/en#contact): we will tell you honestly what is worth doing.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "What is a llms.txt file?",
+        a:
+          "A Markdown file at the root of a website (/llms.txt) that summarises the site and lists its key pages for AI tools. It is a proposal from 2024, not an official standard.",
+      },
+      {
+        q: "Does llms.txt improve my ranking on Google?",
+        a:
+          "No evidence says so. As far as we know Google Search does not use it, and Ahrefs reports a Google statement that it is not made for search.",
+      },
+      {
+        q: "Do ChatGPT or other AI assistants read llms.txt?",
+        a:
+          "No major provider has committed to using it, and the studies we read found that very few files are requested at all. We could not check our own logs.",
+      },
+      {
+        q: "Is llms.txt the same as robots.txt?",
+        a:
+          "No. robots.txt tells crawlers what they may fetch. llms.txt is a curated guide to your content, and nothing forces a crawler to follow it.",
+      },
+      {
+        q: "Can an empty llms.txt hurt?",
+        a:
+          "According to our notes on Chrome's Agentic Browsing audit, an empty file counts as a failure, while a missing one is not counted. Publish a short accurate file or none.",
+      },
+    ],
+    links: [
+      {
+        label: "SEO vs GEO: online visibility in 2026",
+        url: "/en/blog/seo-vs-geo-online-visibility-2026",
+      },
+      {
+        label: "How to make your business visible in AI search engines",
+        url: "/en/blog/how-to-make-your-business-visible-in-ai-search-engines",
+      },
+      {
+        label: "How to get your app featured in AI search results",
+        url: "/en/blog/how-to-get-your-app-featured-in-ai-search-results",
+      },
+    ],
+  },
 ];
